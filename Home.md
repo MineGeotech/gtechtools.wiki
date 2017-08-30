@@ -1,6 +1,8 @@
-Welcome to the Geotech Tools wiki!
+Welcome to the Geotech Tools help wiki!
 
 This application is used to translate data in mining specific formats into a format that can be read by Surfer geotechnical software (http://www.goldensoftware.com).
+
+The application is still under development, please report bugs and issues
 
 The tool was developed for Mine Geotech  (http://www.minegeotech.com)
 
