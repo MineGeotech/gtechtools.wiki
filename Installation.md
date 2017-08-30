@@ -1,4 +1,4 @@
-To install the application on a Windows machine download the setup files from GitHub.
+To install the application on a Windows machine download the setup file from GitHub.
 
 Download Link
 
