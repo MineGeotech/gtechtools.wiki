@@ -6,13 +6,13 @@ The tool was developed for Mine Geotech  (http://www.minegeotech.com)
 
 Currently support formats for reading are
 
--Surpac String Files (*.str)
--DXF Files (*.dxf)
--Datamine CSV files (*.csv)
+* Surpac String Files (*.str)
+* DXF Files (*.dxf)
+* Datamine CSV files (*.csv)
 
 DXF Files from Surpac, Leapfrog and Datamine have been tested.
 
 The application can export into the following Surfer compatible formats
 
--BLN
--DXF
+* BLN
+* DXF
